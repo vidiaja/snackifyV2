@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snackify - Kentang & Jasuke</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Snackify🔥</div>
+    <div class="header-right">
+        <button class="cart-btn" onclick="openCart()">
+            🛒 <span class="cart-label">Keranjang</span>
+            <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="hero-eyebrow">✨ Digoreng Fresh, Diantar Hangat</div>
+    <h1>Teman Nyemil<br><span>Terbaikmu!</span></h1>
+    <p>Cemilan premium yang digoreng dadakan dan diracik dengan cinta. Mesen sekarang, siap dalam 10 menit!</p>
+</div>
+
+<div class="container">
+
+    <div class="info-strip">
+        <div class="info-strip-icon">⚡</div>
+        <div class="info-strip-text">
+            <strong>Proses Cepat:</strong> Pesanan langsung dikonfirmasi via WhatsApp. Waktu buka: Senin–Sabtu, 10.00–21.00 WIB.
+        </div>
+    </div>
+
+    <div class="section-title">🔥 Menu Andalan</div>
+
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="badge badge-hot">🔥 Terlaris</div>
+            <div class="product-image">
+                <img src="./gambar/kentang.jpg" alt="Kentang Goreng Premium" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </div>
+            <div class="product-info">
+                <div class="product-header">
+                    <h2 class="product-title">Kentang Goreng</h2>
+                    <div class="product-price">Mulai Rp 12.000</div>
+                </div>
+                <p class="product-desc">Potongan kentang pilihan digoreng hingga renyah keemasan. Tersedia dalam berbagai ukuran dan varian rasa!</p>
+                <div class="product-tags">
+                    <span class="tag">🧂 Gurih</span>
+                    <span class="tag">🌶️ Pedas</span>
+                    <span class="tag">⏱️ 10 menit</span>
+                </div>
+                <div class="btn-actions">
+                    <button class="btn-cart" onclick="openVariant('kentang')">+ Checkout</button>
+                    <button class="btn-preorder" onclick="openPreorder('kentang')">📅 Pre-Order</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="badge badge-fav">💚 Favorit</div>
+            <div class="product-image">
+                <img src="./gambar/jasuke.jpeg" alt="Jasuke Lumer" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </div>
+            <div class="product-info">
+                <div class="product-header">
+                    <h2 class="product-title">Jasuke Lumer</h2>
+                    <div class="product-price">Mulai Rp 12.000</div>
+                </div>
+                <p class="product-desc">Jagung manis rebus hangat, disiram susu kental manis, dan ditaburi keju parut melimpah. Manis, gurih, lumer di mulut!</p>
+                <div class="product-tags">
+                    <span class="tag">🧀 Cheesy</span>
+                    <span class="tag">🌽 Manis</span>
+                    <span class="tag">⏱️ 5 menit</span>
+                </div>
+                <div class="btn-actions">
+                    <button class="btn-cart" onclick="openVariant('jasuke')">+ Checkout</button>
+                    <button class="btn-preorder" onclick="openPreorder('jasuke')">📅 Pre-Order</button>
+                </div>
+            </div>
+        </div>
+    </div> <div class="products-grid">
+        <!-- <div class="product-card">
+            <div class="badge badge-hot">isi 3🔥</div>
+            <div class="product-image">
+                <img src="./gambar/risol-mayo.jpeg" alt="Risol Mayo" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </div>
+            <div class="product-info">
+                <div class="product-header">
+                    <h2 class="product-title">Risol Mayo</h2>
+                    <div class="product-price">Mulai Rp 10.000</div>
+                </div>
+                <p class="product-desc">Risol mayo digoreng hingga renyah keemasan. Tersedia dalam berbagai ukuran dan varian rasa!</p>
+                <div class="product-tags">
+                    <span class="tag">🧂 Gurih</span>
+                    <span class="tag">🌶️ Pedas</span>
+                    <span class="tag">⏱️ 10 menit</span>
+                </div>
+                <div class="btn-actions">
+                    <button class="btn-cart" onclick="openVariant('risol')">+ Checkout</button>
+                    <button class="btn-preorder" onclick="openPreorder('risol')">📅 Pre-Order</button>
+                </div>
+            </div>
+        </div> -->
+
+       <!-- <div class="product-card">
+            <div class="badge badge-hot">🔥 Terlaris</div>
+            <div class="product-image">
+                <img src="./gambar/basreng.jpg" alt="Basreng" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </div>
+            <div class="product-info">
+                <div class="product-header">
+                    <h2 class="product-title">Basreng</h2>
+                    <div class="product-price">Mulai Rp 12.000</div>
+                </div>
+                <p class="product-desc">Basreng digoreng hingga renyah keemasan. Pilih ukuran dan varian rasa favoritmu!</p>
+                <div class="product-tags">
+                    <span class="tag">🧂 Gurih</span>
+                    <span class="tag">🌶️ Pedas</span>
+                    <span class="tag">⏱️ 10 menit</span>
+                </div>
+                <div class="btn-actions">
+                    <button class="btn-cart" onclick="openVariant('basreng')">+ Checkout</button>
+                    <button class="btn-preorder" onclick="openPreorder('basreng')">📅 Pre-Order</button>
+                </div>
+            </div> 
+        </div>
+    </div> </div> -->
+
+    
+
+<footer>Made with ❤️ by Snackify</footer>
+
+<div id="toast-container"></div>
+
+<div class="overlay" id="variantOverlay" onclick="handleOverlayClick(event,'variantOverlay')">
+    <div class="modal">
+        <div class="modal-header">
+            <div class="modal-title">🛍️ Pilih Ukuran &amp; Rasa</div>
+            <button class="close-btn" onclick="closeVariant()">✕</button>
+        </div>
+
+        <div class="variant-product-preview">
+            <div class="variant-product-emoji" id="v-emoji"></div>
+            <div>
+                <div class="variant-product-name" id="v-name"></div>
+                <div class="variant-product-base">Pilih ukuran &amp; rasa yang kamu mau</div>
+            </div>
+        </div>
+
+        <div class="variant-section-label">📦 Pilih Ukuran</div>
+        <div class="size-options" id="size-options-container"></div>
+
+        <div class="variant-section-label">🌶️ Pilih Varian Rasa</div>
+        <div class="flavor-options" id="flavor-options-container"></div>
+
+        <button class="btn-add-to-cart-confirm" onclick="confirmVariant()">
+            🛒 <span id="v-btn-text">Tambah ke Keranjang</span>
+        </button>
+    </div>
+</div>
+
+<div class="overlay" id="cartOverlay" onclick="handleOverlayClick(event,'cartOverlay')">
+    <div class="modal">
+        <div class="modal-header">
+            <div class="modal-title">🛒 Keranjangmu</div>
+            <button class="close-btn" onclick="closeCart()">✕</button>
+        </div>
+
+        <div id="cart-body">
+            <div class="cart-empty">
+                <div class="empty-icon">🛒</div>
+                <p>Keranjangmu masih kosong!</p>
+            </div>
+        </div>
+
+        <div id="cart-footer" style="display:none;">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">Rp 0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Ongkir</span>
+                    <span style="color:var(--green);font-weight:600;">Gratis 🎉</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cart-total">Rp 0</span>
+                </div>
+            </div>
+            <button class="btn-wa" onclick="openPayment()">
+                <span class="wa-icon">💳</span>
+                Lanjut ke Pembayaran
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="paymentOverlay" onclick="handleOverlayClick(event,'paymentOverlay')">
+    <div class="modal">
+        <div class="modal-header">
+            <div class="modal-title">💳 Info Pembayaran</div>
+            <button class="close-btn" onclick="closePayment()">✕</button>
+        </div>
+
+        <div class="payment-header-info">
+            ✅ Pesananmu sudah siap! Silakan transfer ke salah satu e-wallet di bawah, lalu kirim bukti pembayaran ke WhatsApp kami.
+        </div>
+
+        <div class="payment-total-box">
+            <span>Total yang harus dibayar</span>
+            <span id="payment-total-display">Rp 0</span>
+        </div>
+
+        <div class="ewallet-list">
+            <div class="ewallet-item">
+                <div class="ewallet-left">
+                    <div class="ewallet-logo logo-dana">D</div>
+                    <div class="ewallet-info">
+                        <span class="ewallet-name">DANA</span>
+                        <span class="ewallet-number">085813070897</span>
+                        <span class="ewallet-owner">meidono R.</span>
+                    </div>
+                </div>
+                <button class="copy-btn" onclick="copyNumber('085813070897', this)">Salin</button>
+            </div>
+
+            <div class="ewallet-item">
+                <div class="ewallet-left">
+                    <div class="ewallet-logo logo-gopay">G</div>
+                    <div class="ewallet-info">
+                        <span class="ewallet-name">GoPay</span>
+                        <span class="ewallet-number">085813070897</span>
+                        <span class="ewallet-owner">meidono R.</span>
+                    </div>
+                </div>
+                <button class="copy-btn" onclick="copyNumber('085813070897', this)">Salin</button>
+            </div>
+        </div>
+
+        <div class="payment-note">
+            📸 <strong>Wajib kirim bukti bayar!</strong> Setelah transfer, screenshot bukti pembayaran dan kirim ke WhatsApp kami. Pesanan diproses setelah pembayaran dikonfirmasi.
+        </div>
+
+        <button class="btn-wa" onclick="checkoutWA()">
+            <span class="wa-icon">💬</span>
+            Kirim Pesanan &amp; Bukti Bayar via WA
+        </button>
+    </div>
+</div>
+
+<div class="overlay" id="preorderOverlay" onclick="handleOverlayClick(event,'preorderOverlay')">
+    <div class="modal">
+        <div class="modal-header">
+            <div class="modal-title">📅 Pre-Order</div>
+            <button class="close-btn" onclick="closePreorder()">✕</button>
+        </div>
+
+        <div class="preorder-form">
+            <p style="font-size:0.88rem;color:var(--muted);margin-top:-10px;">Pesan sekarang, ambil/antar sesuai jadwalmu!</p>
+
+            <div class="form-group">
+                <label class="form-label">Nama Pemesan *</label>
+                <input type="text" class="form-input" id="po-name" placeholder="Contoh: Budi Santoso">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">No. WhatsApp *</label>
+                <input type="tel" class="form-input" id="po-phone" placeholder="Contoh: 0812-xxxx-xxxx">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Pilih Menu *</label>
+                <div class="product-select-grid" id="po-menu-grid"></div>
+            </div>
+
+            <div class="info-strip" style="margin-bottom:0;">
+                <div class="info-strip-icon">⏳</div>
+                <div class="info-strip-text">
+                    <strong>Estimasi waktu</strong> akan dikonfirmasi langsung oleh penjual via WhatsApp setelah pre-order diterima.
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Catatan Tambahan</label>
+                <input type="text" class="form-input" id="po-note" placeholder="Contoh: tidak pakai garam, pedas, dll.">
+            </div>
+
+            <button class="btn-submit-preorder" onclick="submitPreorder()">
+                💬 Kirim Pre-Order via WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="javascript.js"></script>
+
+</body>
+</html>
